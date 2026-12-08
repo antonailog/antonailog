@@ -60,7 +60,7 @@
 
 ## 🧩 Skill
 
-39 个开源 Skill，给 Claude Code / Codex 用，分六类：AI 编程、AI 设计、知识整理、写作发布、Skill 与 Prompt、日常工具。[在网站上看全部 →](https://antonailog.com/skills/)
+41 个开源 Skill，给 Claude Code / Codex 用，分六类：AI 编程、AI 设计、知识整理、写作发布、Skill 与 Prompt、日常工具。[在网站上看全部 →](https://antonailog.com/skills/)
 
 <table>
 <tr>
@@ -99,10 +99,10 @@
 <p><a href="https://antonailog.com/skills/#prompt-craft">详细介绍 →</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/antonailog/skills"><img src="assets/cards/more-skills.zh.jpg" alt="还有 18 个 Skill" /></a>
-<h4>➕ <a href="https://github.com/antonailog/skills">还有 18 个 Skill</a> <a href="https://github.com/antonailog/skills/stargazers"><img src="https://img.shields.io/github/stars/antonailog/skills?style=social" alt="GitHub stars" /></a></h4>
-<p><b>播客、论文、小红书、公众号……</b><br>播客笔记、论文卡片、知识画布、飞书镜像、小红书笔记、公众号发布、产品文档、跟随鼠标的 3D 头像、派活给 Codex、prompt 库、Mac 磁盘清理。</p>
-<p><a href="https://antonailog.com/skills/">全部 39 个，按类看</a></p>
+<a href="https://github.com/antonailog/skills"><img src="assets/cards/more-skills.zh.jpg" alt="还有 20 个 Skill" /></a>
+<h4>➕ <a href="https://github.com/antonailog/skills">还有 20 个 Skill</a> <a href="https://github.com/antonailog/skills/stargazers"><img src="https://img.shields.io/github/stars/antonailog/skills?style=social" alt="GitHub stars" /></a></h4>
+<p><b>播客、论文、小红书、公众号……</b><br>播客笔记、论文卡片、知识画布、飞书镜像、知识总结图、小红书笔记、公众号发布、产品文档、跟随鼠标的 3D 头像、派活给 Codex、prompt 库、界面设计、Mac 磁盘清理。</p>
+<p><a href="https://antonailog.com/skills/">全部 41 个，按类看</a></p>
 </td>
 </tr>
 </table>

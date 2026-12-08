@@ -60,7 +60,7 @@
 
 ## 🧩 Skills
 
-39 open-source skills for Claude Code / Codex, in six groups: AI coding, AI design, knowledge, writing & publishing, skills & prompts, everyday tools. [Browse them all →](https://antonailog.com/skills/)
+41 open-source skills for Claude Code / Codex, in six groups: AI coding, AI design, knowledge, writing & publishing, skills & prompts, everyday tools. [Browse them all →](https://antonailog.com/skills/)
 
 <table>
 <tr>
@@ -99,10 +99,10 @@
 <p><a href="https://antonailog.com/skills/#prompt-craft">Details →</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/antonailog/skills"><img src="assets/cards/more-skills.jpg" alt="18 more skills" /></a>
-<h4>➕ <a href="https://github.com/antonailog/skills">18 more skills</a> <a href="https://github.com/antonailog/skills/stargazers"><img src="https://img.shields.io/github/stars/antonailog/skills?style=social" alt="GitHub stars" /></a></h4>
-<p><b>Podcasts, papers, Xiaohongshu, WeChat…</b><br>Podcast notes, paper cards, knowledge canvas, Feishu mirror, Xiaohongshu notes, WeChat publishing, PM docs, a 3D avatar that follows the cursor, Codex delegation, a prompt vault, Mac disk cleanup.</p>
-<p><a href="https://antonailog.com/skills/">All 39, by group</a></p>
+<a href="https://github.com/antonailog/skills"><img src="assets/cards/more-skills.jpg" alt="20 more skills" /></a>
+<h4>➕ <a href="https://github.com/antonailog/skills">20 more skills</a> <a href="https://github.com/antonailog/skills/stargazers"><img src="https://img.shields.io/github/stars/antonailog/skills?style=social" alt="GitHub stars" /></a></h4>
+<p><b>Podcasts, papers, Xiaohongshu, WeChat…</b><br>Podcast notes, paper cards, knowledge canvas, Feishu mirror, summary diagrams, Xiaohongshu notes, WeChat publishing, PM docs, a 3D avatar that follows the cursor, Codex delegation, a prompt vault, UI design, Mac disk cleanup.</p>
+<p><a href="https://antonailog.com/skills/">All 41, by group</a></p>
 </td>
 </tr>
 </table>
